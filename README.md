@@ -1,4 +1,4 @@
-<img width="920" height="650" alt="image" src="https://github.com/user-attachments/assets/a5f37111-f843-4103-bc50-db4e7a1f2c59" /># Hackbook 
+# Hackbook 
 
 Hackbook is a platform to convert any SBC (single board computer) into a laptop.
 
@@ -44,6 +44,14 @@ An IC monitors the current and voltage of the battery and the total load which i
 ### The rest
 
 I cant explain everything here so you should look at the first page of the Schematic which will have a block diagram telling everything.
+
+## images
+
+<img width="1117" height="766" alt="image" src="https://github.com/user-attachments/assets/47c1539b-37ff-4716-8b43-b57ea9376f94" />
+
+<img width="1087" height="441" alt="image" src="https://github.com/user-attachments/assets/22a70b8b-00da-424e-a0d1-7d3c62c8cf2b" />
+
+
 
 ## Ai usage
 
